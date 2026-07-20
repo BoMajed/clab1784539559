@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: echo
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: "ECHOFIRED {{ title }} ECHOFIRED"
